@@ -1,0 +1,15 @@
+* ### Fica Theme v1.5
+
+     > [Updated file/s](https://github.com/Involts/jekyll-theme-fica/commit/2ba7e39f6bc8b35341e7c7677d1036a9e6cf2474)
+
+* ### Fica Theme v1.4
+   
+     > [Updated file/s](https://github.com/Involts/jekyll-theme-fica/commit/c91f9c11e858270ce6cb05a3b836386e8f156fd8)
+
+* ### Fica Theme v1.3
+
+     > [Updated file/s](https://github.com/Involts/jekyll-theme-fica/commit/a8bec17673ccf3a8bc30f9727ffe2b19f8e18387)
+
+* ### Fica Theme v1.1
+
+     > [Updated file/s](https://github.com/Involts/jekyll-theme-fica/commit/76b856eef93e76cbe1f33e94be88e030120115d0)
