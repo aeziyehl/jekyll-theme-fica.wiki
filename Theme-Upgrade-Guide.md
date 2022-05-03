@@ -1,5 +1,14 @@
 ### Here are the changes in the critical files and site configuration options between updates.
 
+* ### Fica Theme v2.0
+
+     > [Updated file/s](https://github.com/Involts/jekyll-theme-fica/commit/0c9c132b84d4a369236a5f9380cbf812299a2098)
+
+
+* ### Fica Theme v1.9
+
+     > [Updated file/s](https://github.com/Involts/jekyll-theme-fica/commit/2daa5e81348a6ee9dbc352ca3c34ddf435c21dff)
+
 * ### Fica Theme v1.8
 
      > [Updated file/s](https://github.com/Involts/jekyll-theme-fica/commit/bd243db140502737d2462fd2c2e5ecfb96eb18c2)
